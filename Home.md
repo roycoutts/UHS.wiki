@@ -1,7 +1,7 @@
 Welcome to the UHS wiki!
 
 
-### Get-ColorTable ([info](https://github.com/roycoutts/UHS/wiki/Get%E2%80%90ColorTable.ps1)|code)
+### Get-ColorTable ([info](https://github.com/roycoutts/UHS/wiki/Get%E2%80%90ColorTable.ps1)|[code](https://github.com/roycoutts/UHS/blob/master/Get-ColorTable.ps1))
         Automatically and easily create a list of colors on a webpage. Includes: 
 
         * Toggle Dark Mode / Toggle Light Mode
