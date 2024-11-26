@@ -49,3 +49,5 @@ It automatically gathers information about different colors and then makes an ea
 
 ## Example Use
 Imagine you’re designing something and need to pick colors. Instead of guessing, you can use this script to get a clear view of all available colors and their details, making your design work easier and more precise.
+
+[GO HOME](https://github.com/roycoutts/UHS/wiki)
