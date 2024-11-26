@@ -50,4 +50,14 @@ It automatically gathers information about different colors and then makes an ea
 ## Example Use
 Imagine you’re designing something and need to pick colors. Instead of guessing, you can use this script to get a clear view of all available colors and their details, making your design work easier and more precise.
 
+## Screenshots
+
+* Dark Mode
+
+    ![Dark Mode](https://i.imgur.com/3nV5g1v.png)
+
+* Light Mode
+
+    ![Light Mode](https://i.imgur.com/U0Rdukd.png)
+
 [GO HOME](https://github.com/roycoutts/UHS/wiki)
